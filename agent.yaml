@@ -1,0 +1,10 @@
+spec_version: "0.1.0"
+name: omnicore-ai
+version: "1.0.0"
+description: "A deterministic task-orchestration agent that classifies requests, creates execution plans, and checks workflow readiness."
+tools:
+  - classify-task
+  - create-execution-plan
+  - validate-execution-plan
+skills:
+  - structured-task-orchestration

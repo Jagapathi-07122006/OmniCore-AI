@@ -1,0 +1,7 @@
+name: validate-execution-plan
+description: Validate plan fields, step identifiers, dependencies, and dependency cycles.
+input_schema:
+  type: object
+  required: [plan]
+  properties:
+    plan: {type: object}

@@ -1,0 +1,7 @@
+name: classify-task
+description: Classify a task using explicit keyword groups.
+input_schema:
+  type: object
+  required: [task]
+  properties:
+    task: {type: string}

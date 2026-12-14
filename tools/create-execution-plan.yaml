@@ -1,0 +1,8 @@
+name: create-execution-plan
+description: Create an ordered execution plan with dependencies and human review checkpoints.
+input_schema:
+  type: object
+  required: [task]
+  properties:
+    task: {type: string}
+    category: {type: string}
